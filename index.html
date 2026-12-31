@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101722">
+  <title>Turbo Toy Racers · Tiny cars. Big races.</title>
+  <meta name="description" content="Toy-sized cars. Full-sized rivalries. Discover Turbo Toy Racers, with 30 tracks, three multiplayer arenas and local split-screen racing for up to four players.">
+  <meta property="og:title" content="Turbo Toy Racers">
+  <meta property="og:description" content="Tiny cars. Big races. Watch the trailer and get ready for four-player split-screen racing on Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://six-children-productions.github.io/turbo-toy-racers-website/">
+  <meta property="og:image" content="https://six-children-productions.github.io/turbo-toy-racers-website/assets/hero.webp">
+  <link rel="canonical" href="https://six-children-productions.github.io/turbo-toy-racers-website/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261215cup">
+  <style>
+    .current-build-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .current-build-gallery img{height:auto;aspect-ratio:16/9;object-fit:contain}
+    .current-build-showcase{margin-top:44px}
+    .current-build-showcase>p{color:var(--muted);margin:6px 0 17px}
+    .current-build-showcase-link a,.current-build-gallery-link a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:850px){.current-build-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:575px){.current-build-gallery{grid-template-columns:minmax(0,1fr)}}
+    .p6-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin:22px 0 32px}
+    .p6-links a,.p6-more{color:var(--cyan);font-weight:700;text-underline-offset:4px;text-decoration:underline}
+    .p6-subhead{margin:52px 0 22px;font-size:clamp(22px,3vw,32px);letter-spacing:-.6px}
+    .p6-gallery figcaption h3{margin:11px 0 0;font-size:18px}
+    .p6-gallery button:hover img,.current-build-gallery button:hover img{transform:none}
+    .p6-gallery button:hover{box-shadow:0 0 0 2px var(--cyan)}
+    .p6-copy{max-width:78ch;margin-top:28px;color:var(--muted)}
+    .p6-copy p+p,.p6-help p,.p6-help li+li{margin-top:14px}
+    .p6-copy strong,.p6-help strong{color:var(--text,#fff)}
+    #modes .feature-no{display:block;font-size:14px;letter-spacing:.02em;line-height:1.4;height:auto;max-width:none}
+    .p6-links a:focus-visible,.p6-more:focus-visible,.gallery button:focus-visible{outline:3px solid var(--cyan,#54e3fe);outline-offset:4px}
+    #modes,#friends,#controls,#track-editor,#indoor-gallery,#arena-gallery,#outdoor-gallery{scroll-margin-top:96px}
+    .p6-help{display:grid;grid-template-columns:1.05fr 1fr;gap:6%;border-top:1px solid var(--border);margin-top:48px;padding-top:38px}
+    .p6-help section{min-width:0;color:var(--muted);font-size:15px}
+    .p6-help h3{font-size:24px;margin:0 0 20px;color:var(--text)}
+    .p6-help table{width:100%;border-collapse:collapse;text-align:left;table-layout:fixed;overflow-wrap:anywhere;font-size:14px}
+    .p6-help th,.p6-help td{vertical-align:top;padding:8px 8px 8px 0;border-bottom:1px solid var(--border)}
+    .p6-help th{color:var(--text)}.p6-help thead th{color:var(--cyan)}
+    .p6-help ol{padding-left:1.4em;margin:0 0 20px}
+    .p6-help li::marker{color:var(--orange);font-weight:800}
+    .p6-cinema{display:grid;grid-template-columns:1fr 1fr;align-items:center;margin-top:34px}
+    .p6-cinema>article{color:var(--muted);max-width:44ch}
+    .p6-cinema h3{color:var(--text);margin:0 0 12px}
+    @media(min-width:851px){
+      #indoor-gallery{grid-template-columns:repeat(6,minmax(0,1fr))}
+      #indoor-gallery figure{grid-column:span 2}
+      #indoor-gallery figure:nth-child(-n+2),#indoor-gallery figure:nth-child(6),#indoor-gallery figure:nth-child(7){grid-column:span 3}
+      #outdoor-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+    }
+    @media(max-width:850px){.p6-help{grid-template-columns:1fr;gap:36px}.p6-cinema{grid-template-columns:1fr}}
+    @media(max-width:640px){.p6-links{gap:12px 18px;font-size:14px}.p6-help table{font-size:13px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery button img,.orange{transition:none}}
+  </style>
+  <script src="script.js?v=20261215cup" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Turbo Toy Racers home"><span class="brand-mark" aria-hidden="true">T<span>↗</span></span><span>TURBO TOY<small>RACERS</small></span></a>
+    <nav aria-label="Main navigation"><a href="#trailer">Trailer</a><a href="#tracks">The tracks</a><a class="nav-play" href="#invite">Request invitation <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/hero.webp" alt="Game menu artwork: red, green and yellow toy racers cornering around a backyard race track." fetchpriority="high" width="1672" height="941">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> SIX CHILDREN PRODUCTIONS</p>
+        <h1 id="hero-title">TINY CARS.<br><em>BIG RACES.</em></h1>
+        <p class="hero-copy">The whole world is your racetrack.<br>Grab a controller. Pick your racer. Bring your rivals.</p>
+        <div class="hero-actions"><a class="button orange" href="#invite">Request invitation <span aria-hidden="true">↗</span></a><a class="watch-link" href="#trailer"><span class="play-icon" aria-hidden="true">▶</span> Watch the trailer</a></div>
+        <p class="platform">WINDOWS PC <span>•</span> SINGLE PLAYER + LOCAL MULTIPLAYER</p>
+      </div>
+      <div class="art-label">MENU ARTWORK</div>
+      <a class="scroll-cue" href="#overview" aria-label="Explore the game">SCROLL TO THE START LINE <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="overview wrap" id="overview" aria-label="Game overview">
+      <p>Small scale.<br><strong>Serious competition.</strong></p>
+      <dl><div><dt>30</dt><dd>RACE TRACKS</dd></div><div><dt>3</dt><dd>MULTIPLAYER ARENAS</dd></div><div><dt>1–4</dt><dd>LOCAL PLAYERS</dd></div></dl>
+    </section>
+
+    <section class="trailer-section wrap" id="trailer" aria-labelledby="trailer-heading">
+      <div class="section-top"><div><p class="eyebrow">01 / LIGHTS OUT</p><h2 id="trailer-heading">A little taste of <em>turbo.</em></h2></div><p>Take the jump. Chase the pack.<br>Watch the cinematic opening.</p></div>
+      <div class="video-frame"><video controls playsinline preload="none" poster="assets/trailer-poster.jpg" aria-label="Turbo Toy Racers cinematic opening trailer"><source src="assets/trailer-game-intro-43d4683c.mp4" type="video/mp4"><p>Your browser cannot play this video. <a href="assets/trailer-game-intro-43d4683c.mp4">Download the trailer.</a></p></video></div>
+      <div class="media-caption"><span>CINEMATIC OPENING</span><a class="p6-more" href="assets/trailer-game-intro-43d4683c.mp4">Open the trailer directly</a></div>
+    </section>
+
+    <section class="tracks-section wrap" id="tracks" aria-labelledby="tracks-heading">
+      <div class="section-top"><div><p class="eyebrow">02 / WINDOWS PREVIEW</p><h2 id="tracks-heading">Tiny cars. <em>Big worlds.</em></h2></div><p>Explore 30 racing tracks and three dedicated multiplayer arenas. Select a screenshot for a closer look.</p></div>
+      <div class="p6-links" aria-label="Browse the playtest">
+        <a href="#indoor-gallery">Indoor tracks</a><a href="#arena-gallery">Arenas</a><a href="#outdoor-gallery">Outdoor tracks</a><a href="#modes">Game modes</a><a href="#friends">Play with friends</a><a href="#controls">Controls</a><a href="#track-editor">Track Editor</a>
+      </div>
+      <h3 class="p6-subhead">Ten indoor tracks</h3>
+      <div class="gallery current-build-gallery p6-gallery" id="indoor-gallery">
+        <figure data-track="bedroom-bedlam"><button class="zoom-image" type="button" aria-label="Enlarge Bedroom Bedlam"><img src="assets/playtest-p6/bedroom-bedlam-c3c613c8a2b16fb2.jpg" alt="A red buggy chases the pack between a giant wicker basket and a toy train, with a moon lamp ahead." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Bedroom Bedlam</h3></figcaption></figure>
+        <figure data-track="garage-gearstorm"><button class="zoom-image" type="button" aria-label="Enlarge Garage Gearstorm"><img src="assets/playtest-p6/garage-gearstorm-589c670570c86732.jpg" alt="A red car jumps a roller pit between a mechanic&#x27;s stool and a yellow test meter, with two green racers behind." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Garage Gearstorm</h3></figcaption></figure>
+        <figure data-track="desktop-doodle-dash"><button class="zoom-image" type="button" aria-label="Enlarge Desktop Doodle Dash"><img src="assets/playtest-p6/desktop-doodle-dash-36eb9523fd0ca919.jpg" alt="From the cockpit, a silver six-wheeler pulls alongside under a book tunnel illustrated with a ship and compass." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Desktop Doodle Dash</h3></figcaption></figure>
+        <figure data-track="countertop-calamity"><button class="zoom-image" type="button" aria-label="Enlarge Countertop Calamity"><img src="assets/playtest-p6/countertop-calamity-b90055302de543a7.jpg" alt="A tiny car sails over water beside a toy boat, heading for the bend by a croissant and strawberries." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Countertop Calamity</h3></figcaption></figure>
+        <figure data-track="toybox-turbo-trouble"><button class="zoom-image" type="button" aria-label="Enlarge Toybox Turbo Trouble"><img src="assets/playtest-p6/toybox-turbo-trouble-f4ec1021b9d5404e.jpg" alt="Two red racers pass a dinosaur on wheels and a toy tool kit on their way to a tower of alphabet blocks." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Toybox Turbo Trouble</h3></figcaption></figure>
+        <figure data-track="pencilcase-panic"><button class="zoom-image" type="button" aria-label="Enlarge Pencilcase Panic"><img src="assets/playtest-p6/pencilcase-panic-71ced5e38e51c77b.jpg" alt="Bear, rabbit and fox pencil toppers loom over a purple rival seen from the driver&#x27;s seat." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Pencilcase Panic</h3></figcaption></figure>
+        <figure data-track="basement-boiler-blast"><button class="zoom-image" type="button" aria-label="Enlarge Basement Boiler Blast"><img src="assets/playtest-p6/basement-boiler-blast-8899815c13e90fd5.jpg" alt="A red buggy closes on a yellow roadster below a basement fan and bright red pipe valves." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Basement Boiler Blast</h3></figcaption></figure>
+        <figure data-track="laundry-basket-loop"><button class="zoom-image" type="button" aria-label="Enlarge Laundry Basket Loop"><img src="assets/playtest-p6/laundry-basket-loop-ce0b672d853950b0.jpg" alt="The driver follows a line of racers past giant red sneakers, striped socks and a toy puppy under the drying rack." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Laundry Basket Loop</h3></figcaption></figure>
+        <figure data-track="craftroom-cardboard-clash"><button class="zoom-image" type="button" aria-label="Enlarge Craftroom Cardboard Clash"><img src="assets/playtest-p6/craftroom-cardboard-clash-e6be3dc9a1628ab7.jpg" alt="A red racer clears a cardboard canal filled with toy tugboats, folded paper boats and water lilies." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Craftroom Cardboard Clash</h3></figcaption></figure>
+        <figure data-track="attic-airborne"><button class="zoom-image" type="button" aria-label="Enlarge Attic Airborne"><img src="assets/playtest-p6/attic-airborne-8aced9ad00105ece.jpg" alt="A red buggy jumps over exposed clockwork between a gold pocket watch and an oversized suitcase." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Attic Airborne</h3></figcaption></figure>
+      </div>
+      <h3 class="p6-subhead">Three multiplayer arenas</h3>
+      <div class="gallery current-build-gallery p6-gallery" id="arena-gallery">
+        <figure data-track="toy-warehouse"><button class="zoom-image" type="button" aria-label="Enlarge Toy Warehouse"><img src="assets/playtest-p6/toy-warehouse-272639c6ffad138e.jpg" alt="A red missile pickup floats at the entrance to the warehouse Dispatch tunnel, seen from the yellow cockpit." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Toy Warehouse</h3></figcaption></figure>
+        <figure data-track="backyard-fort"><button class="zoom-image" type="button" aria-label="Enlarge Backyard Fort"><img src="assets/playtest-p6/backyard-fort-542698633287a75e.jpg" alt="From the green cockpit, the driver faces an arrow-marked wooden ramp between the two backyard fort towers." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Backyard Fort</h3></figcaption></figure>
+        <figure data-track="pocket-city"><button class="zoom-image" type="button" aria-label="Enlarge Pocket City"><img src="assets/playtest-p6/pocket-city-c04f6a2413cc9cff.jpg" alt="An aqua buggy approaches a pickup ringed in blue on the road beneath the clock at Central Station." loading="lazy" width="1920" height="1080"></button><figcaption><h3>Pocket City</h3></figcaption></figure>
+      </div>
+      <h3 class="p6-subhead">Outdoor tracks</h3>
+      <div class="gallery current-build-gallery" id="outdoor-gallery">
+        <figure><button class="zoom-image" type="button" aria-label="Enlarge Abyssal Reef"><img src="assets/playtest-20261217-abyssal-reef.jpg" alt="Toy cars race over clear turquoise water, with sailing ships beside the causeway." loading="lazy" width="1280" height="720"></button><figcaption><span>GAMEPLAY</span><h3>Abyssal Reef</h3><p>Race past sailing ships on an open-water causeway.</p></figcaption></figure>
+        <figure><button class="zoom-image" type="button" aria-label="Enlarge Wildwood Trail"><img src="assets/playtest-20261217-wildwood-trail.jpg" alt="A toy racer follows a banked curve between trees on Wildwood Trail." loading="lazy" width="1280" height="720"></button><figcaption><span>GAMEPLAY</span><h3>Wildwood Trail</h3><p>Follow the winding road through dense woodland.</p></figcaption></figure>
+        <figure><button class="zoom-image" type="button" aria-label="Enlarge Caldera Rush"><img src="assets/playtest-20261217-caldera-rush.jpg" alt="Toy racers approach a raised jump between volcanic rocks and glowing lava." loading="lazy" width="1280" height="720"></button><figcaption><span>GAMEPLAY</span><h3>Caldera Rush</h3><p>Take a jump across the lava-lit caldera.</p></figcaption></figure>
+        <figure><button class="zoom-image" type="button" aria-label="Enlarge Nebula Ribbon"><img src="assets/playtest-20261217-nebula-ribbon.jpg" alt="A toy racer crosses a light-trimmed space track above a purple nebula." loading="lazy" width="1280" height="720"></button><figcaption><span>GAMEPLAY</span><h3>Nebula Ribbon</h3><p>Chase the pack past planets and space stations.</p></figcaption></figure>
+      </div>
+      <div class="gallery current-build-gallery p6-cinema">
+        <figure><button class="zoom-image" type="button" aria-label="Enlarge Abyssal Reef cutscene"><img src="assets/playtest-20261217-campaign-reef.jpg" alt="A gold racer and a red racer line up beside a pink Kraken tentacle." loading="lazy" width="1920" height="1080"></button><figcaption><span>CAMPAIGN CUTSCENE</span><h3>Abyssal Reef cutscene</h3><p>From the After-Hours Cup story.</p></figcaption></figure>
+        <article><h3>After-Hours Cup</h3><p>Follow the racers through the campaign and earn 15 car rewards on your way to the finale.</p><p>The Cup includes the ten indoor tracks updated in P6. The finale keeps the revised announcer delivery.</p></article>
+      </div>
+      <div class="current-build-showcase" id="gameplay-showcase" aria-labelledby="gameplay-heading">
+        <h3 id="gameplay-heading">Gameplay showcase</h3>
+        <p>Six tracks from the December 17 playtest, with in-game sound. This earlier video predates P6.</p>
+        <div class="video-frame"><video controls playsinline preload="none" poster="assets/playtest-20261217-abyssal-reef.jpg" aria-label="Gameplay from the December 17 playtest"><source src="assets/playtest-20261217-track-showcase.mp4" type="video/mp4"><p>Your browser cannot play this video. <a href="assets/playtest-20261217-track-showcase.mp4">Download the gameplay showcase.</a></p></video></div>
+        <p class="current-build-showcase-link"><a href="assets/playtest-20261217-track-showcase.mp4">Open the gameplay video directly</a></p>
+      </div>
+    </section>
+
+    <section class="race-your-way" id="modes" aria-labelledby="play-heading"><div class="wrap">
+      <p class="eyebrow">03 / YOUR RACE. YOUR RULES.</p><h2 id="play-heading">Pick a <em>game mode.</em></h2>
+      <div class="p6-copy"><p>Watch for the After-Hours Cup’s 3–2–1–GO! countdown in Single Race, split-screen, custom races, LAN Play and Online Play. Party rounds and rematches use it too. Drive on GO!</p><p>Race the After-Hours Cup or set up a Single Race. Random Map and Random Music work independently. All multiplayer cars race with the same performance and upgrade levels. Garage upgrades still count in Single Race and Campaign.</p><p>For local party games, choose <strong>Multiplayer &gt; Split-Screen</strong> and connect one controller per driver.</p><p>Choose How to Play in Multiplayer. Use Left or Right to read the other modes without changing the lobby. Press Back, Esc or B to return.</p></div>
+      <div class="features"><article><span class="feature-no">2–4 local drivers</span><h3>Treasure Rush</h3><p>Collect one point per coin. Move on so the trails can refill. Collect the most coins to win. Party coins do not add to garage cash.</p></article><article><span class="feature-no">2–4 local drivers</span><h3>Bumper Tag</h3><p>When you are IT, bump another driver to pass the tag. Finish with the least time tagged. Pick a circuit or one of the three arenas.</p></article><article><span class="feature-no">2 or 4 local drivers</span><h3>Capture the Flag</h3><p>Play in an arena on two equal teams. Bring their flag home while yours is at base. Bump the carrier to knock the flag loose. Score three first or lead when time runs out. Equal scores mean a draw. Only here, the first two drivers pick different team colors for the match. Saved paint stays unchanged.</p></article></div>
+      <div class="p6-copy"><p>Use Nitro, missiles, bombs and Blink Beam in Treasure Rush, Bumper Tag and Capture the Flag. In Bumper Tag, only a bump passes IT. In Capture the Flag, a weapon hit can dislodge the flag.</p></div>
+      <h3 class="p6-subhead" id="friends">Play with friends</h3>
+      <div class="p6-copy"><p>Turbo Toy Racers is in a closed, invitation-only Windows PC playtest. Local split-screen is available; LAN and online multiplayer are still being tested, and online access is not guaranteed. Approved testers will receive private instructions.</p><p><a class="p6-more" href="#invite">Request a playtest invitation</a></p></div>
+      <div class="p6-help">
+        <section id="controls" aria-labelledby="controls-heading"><h3 id="controls-heading">Default controls</h3>
+          <table><thead><tr><th scope="col">Action</th><th scope="col">Keyboard</th><th scope="col">Controller</th></tr></thead><tbody><tr><th scope="row">Accelerate</th><td>W</td><td>RT or X</td></tr><tr><th scope="row">Brake or reverse</th><td>S</td><td>LT or B</td></tr><tr><th scope="row">Steer</th><td>A / D</td><td>Left stick</td></tr><tr><th scope="row">Nitro</th><td>Left Shift</td><td>A / South</td></tr><tr><th scope="row">Fire missile</th><td>Space</td><td>Right bumper</td></tr><tr><th scope="row">Drop bomb</th><td>B</td><td>Left bumper</td></tr><tr><th scope="row">Blink Beam</th><td>R</td><td>Y / North</td></tr><tr><th scope="row">Switch Camera View</th><td>C</td><td>Left stick click</td></tr><tr><th scope="row">Pause</th><td>Esc</td><td>Start / Menu</td></tr></tbody></table>
+          <p>Switch between Chase, Close and Cockpit. The arrow keys also work in solo play. To rebind a control, open Options &gt; Keyboard &amp; Controller, select an action and press the new input.</p><p>Red buttons show available actions. Blue marks the current choice or focus. Gray marks unavailable options. Highlighting a locked car lets you preview it without unlocking it.</p><p>In split-screen, press A / South to join, choose a car and select Ready. Pick your own paint unless you’re playing Capture the Flag. Once everyone is ready, Player 1 presses Start / Menu. For individual controls, choose Controller Mapping and then Save Controls. The D-pad also steers in split-screen.</p>
+        </section>
+        <section id="track-editor" aria-labelledby="edit-heading"><h3 id="edit-heading">Track Editor quick start</h3><ol><li>Open <strong>Track Editor</strong> and select <strong>First Map</strong> next to <strong>Help</strong>, or press <strong>F2</strong>. Reopen it any time to repeat the tutorial. <strong>F1</strong> shows the controls.</li><li>Choose <strong>Practice Map</strong> to start an unsaved loop. For a different template, choose <strong>New</strong>, then <strong>Indoor</strong> or <strong>Outdoor</strong>. Use the D-pad or arrow keys to move, A or Enter to choose, and B or Esc to go back.</li><li>Drag the blue rings with the mouse to shape the road. Select <strong>Check</strong> and fix any errors. Choose <strong>Test Drive</strong> to try a lap. Pause, choose <strong>Back to Editor</strong>, then <strong>Save</strong> to keep your circuit.</li><li>To reopen a circuit, select <strong>Load Map</strong>, pick the saved map and choose <strong>Load Map</strong> again.</li><li>To share, choose <strong>Share Map</strong> and, if prompted, <strong>Save &amp; Share</strong>. Select <strong>Copy Shared Path</strong>, paste it into the address bar in File Explorer and send your friend the named <strong>.ttrtrack</strong> file.</li><li>On the other PC, open <strong>Track Editor &gt; Import Map &gt; Copy Shared Path</strong>. Paste the path into File Explorer and copy the file there. Return to the editor and select <strong>Refresh</strong>, the file, <strong>Import a Copy</strong> and <strong>Load Map</strong>. The original stays separate.</li></ol>
+
+
+        </section>
+      </div>
+    </div></section>
+
+    <section class="download wrap" id="invite" aria-labelledby="invite-heading">
+      <div class="download-intro">
+        <p class="eyebrow">04 / CLOSED PLAYTEST</p>
+        <h2 id="invite-heading">Ready.<br>Set. <em>Race.</em></h2>
+        <p id="release-status" role="status">Windows PC · Invitation-only playtest<br><strong>Public game downloads are closed.</strong></p>
+        <p>Interested in helping us test Turbo Toy Racers? Send us an email requesting an invitation. If selected, we will reply with private access instructions when testing is available.</p>
+        <p class="current-build-gallery-link"><a href="#tracks">See track screenshots</a> · <a href="#gameplay-showcase">Watch gameplay</a></p>
+        <div class="cup-downloads"><a class="button orange" href="mailto:admin@sixchildrenpress.com?subject=Turbo%20Toy%20Racers%20-%20Playtest%20Invitation%20Request&amp;body=Hi%20Six%20Children%20Productions%2C%0A%0AI%27d%20like%20to%20request%20an%20invitation%20to%20the%20Turbo%20Toy%20Racers%20playtest.%0A%0AThank%20you%21" aria-describedby="release-status">Email for an invitation <span>REQUEST ACCESS</span></a></div>
+        <p class="download-note">Or email <a href="mailto:admin@sixchildrenpress.com">admin@sixchildrenpress.com</a> directly. Requests are reviewed individually and do not guarantee access. We use your email to respond about the playtest.</p>
+      </div>
+      <div class="getting-started"><h3>How to join the closed playtest</h3><ol>
+        <li><span>01</span><div><strong>Request your invitation</strong><p>Tell us you would like to help test Turbo Toy Racers on Windows.</p></div></li>
+        <li><span>02</span><div><strong>Wait for a response</strong><p>Selected testers will receive private instructions. Please do not share access or game files.</p></div></li>
+        <li><span>03</span><div><strong>Race and give feedback</strong><p>Help us test the game and improve controls, multiplayer and the racing experience.</p></div></li>
+      </ol><p class="system-note">The game is not publicly available for download. Release plans and features may change as testing progresses.</p></div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="footer-brand" href="#">TURBO TOY RACERS</a><span>© 2026 Six Children Productions</span><a href="assets/credits.txt?v=20261213">Asset credits</a></footer>
+  <dialog id="image-dialog" aria-label="Enlarged game screenshot"><button class="close-dialog" type="button" aria-label="Close screenshot">✕</button><img src="assets/playtest-20261217-abyssal-reef.jpg" alt=""><p></p></dialog>
+</body>
+</html>
